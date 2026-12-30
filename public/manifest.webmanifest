@@ -1,0 +1,17 @@
+{
+  "name": "Ôn thi CNXHKH — Chủ nghĩa xã hội khoa học",
+  "short_name": "Ôn CNXHKH",
+  "description": "Web ôn thi trắc nghiệm & lý thuyết 7 chương môn Chủ nghĩa xã hội khoa học",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F7F4",
+  "theme_color": "#2563A6",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+
+# Raw PDFs and temporary extraction dump (already compiled into src/data/chapter1-7.js)
+raw_docs/
+scripts/raw_questions.json

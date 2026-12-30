@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Light Mode — Warm paper surface, low-glare reading palette */
+  :root,
+  [data-theme='light'] {
+    --color-canvas: 248 247 244;
+    --color-surface: 255 255 255;
+    --color-subtle: 241 240 235;
+    --color-ink: 28 33 43;
+    --color-muted: 96 104 118;
+    --color-line: 226 224 217;
+    --color-accent: 37 99 166;
+    --color-accent-soft: 233 242 252;
+    --color-accent-ink: 255 255 255;
+    --color-success: 22 128 74;
+    --color-success-soft: 234 248 239;
+    --color-danger: 185 45 45;
+    --color-danger-soft: 253 238 238;
+    --color-warn: 168 102 14;
+    --color-warn-soft: 254 246 229;
+  }
+
+  /* Dark Mode — Soft charcoal/slate, comfortable night reading */
+  [data-theme='dark'] {
+    --color-canvas: 18 21 28;
+    --color-surface: 26 30 39;
+    --color-subtle: 35 41 53;
+    --color-ink: 226 232 240;
+    --color-muted: 148 160 178;
+    --color-line: 48 56 71;
+    --color-accent: 112 176 245;
+    --color-accent-soft: 30 48 70;
+    --color-accent-ink: 15 23 36;
+    --color-success: 74 210 132;
+    --color-success-soft: 24 54 39;
+    --color-danger: 244 122 122;
+    --color-danger-soft: 63 30 33;
+    --color-warn: 240 184 82;
+    --color-warn-soft: 61 46 22;
+  }
+
+  /* Grayscale Mode — E-ink paper monochrome for extended eye comfort */
+  [data-theme='grayscale'] {
+    --color-canvas: 236 236 234;
+    --color-surface: 247 247 245;
+    --color-subtle: 224 224 221;
+    --color-ink: 34 34 34;
+    --color-muted: 102 102 102;
+    --color-line: 204 204 200;
+    --color-accent: 58 58 58;
+    --color-accent-soft: 218 218 215;
+    --color-accent-ink: 250 250 248;
+    --color-success: 52 52 52;
+    --color-success-soft: 222 222 219;
+    --color-danger: 42 42 42;
+    --color-danger-soft: 216 216 213;
+    --color-warn: 66 66 66;
+    --color-warn-soft: 226 226 223;
+    filter: grayscale(100%);
+  }
+
+  html {
+    font-family: 'Be Vietnam Pro', Inter, system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    line-height: 1.65;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--color-line));
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--color-muted) / 0.5);
+}
+
+mark.search-highlight {
+  background-color: rgb(var(--color-warn-soft));
+  color: rgb(var(--color-ink));
+  border-bottom: 1.5px solid rgb(var(--color-warn));
+  padding: 0 2px;
+  border-radius: 3px;
+}
